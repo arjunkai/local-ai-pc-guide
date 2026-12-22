@@ -52,6 +52,7 @@ Before is the first published version, which already had an earlier, partial pas
 ### After the pass, from the owner
 
 - Video thumbnails on the new course page were blurry: 480 px images stretched to about 1,020 device pixels. Now 1280 px.
+- The cooling hoses in the PC drawing looked like antennas. Redrawn with fittings at both ends.
 - The orange first screen was jarring. The page is now neutral with a softer orange accent.
 
 ### Left, and why
