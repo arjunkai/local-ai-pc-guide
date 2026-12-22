@@ -2,9 +2,9 @@
 
 **[Start the course](https://arjunkai.github.io/local-ai-pc-guide/)**
 
-A free ten-lesson course for beginners: how AI works, how to run it on your own computer, and how to train it. Each lesson has a short explanation, one video and a quick question. The main videos take about three hours in total.
+A free course in 11 short lessons, from beginner to advanced: how AI works, how to run it on your own computer, and how to train it. Each lesson has a short explanation, one video and a quick question. The main videos take about three hours in total.
 
-[![The PC guide's first screen: an open PC with two orange graphics cards, a choice of three builds, and the total cost](https://arjunkai.github.io/local-ai-pc-guide/preview.jpg)](https://arjunkai.github.io/local-ai-pc-guide/pc-guide.html)
+[![The PC guide's first screen: an open PC with two graphics cards, a choice of three builds, and the total cost](https://arjunkai.github.io/local-ai-pc-guide/preview.jpg)](https://arjunkai.github.io/local-ai-pc-guide/pc-guide.html)
 
 The course links to a [PC guide](https://arjunkai.github.io/local-ai-pc-guide/pc-guide.html), which compares three builds from about $5,900 to about $42,500 and lists every part.
 
