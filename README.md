@@ -1,23 +1,17 @@
-# Local AI PC guide
+# AI at home
 
-**[Open the guide](https://arjunkai.github.io/local-ai-pc-guide/)**
+**[Start the course](https://arjunkai.github.io/local-ai-pc-guide/)**
 
-What to buy to run AI models at home, explained for people who don't build PCs. It compares three builds, from about $5,900 to about $42,500.
+A free ten-lesson course for beginners: how AI works, how to run it on your own computer, and how to train it. Each lesson has a short explanation, one video and a quick question. The main videos take about three hours in total.
 
-[![The guide's first screen: an open PC with two orange graphics cards, a choice of three builds, and the total cost](https://arjunkai.github.io/local-ai-pc-guide/preview.jpg)](https://arjunkai.github.io/local-ai-pc-guide/)
+[![The PC guide's first screen: an open PC with two orange graphics cards, a choice of three builds, and the total cost](https://arjunkai.github.io/local-ai-pc-guide/preview.jpg)](https://arjunkai.github.io/local-ai-pc-guide/pc-guide.html)
 
-## What's in it
-
-- A drawing of the PC. Press a part to see what it does and what it costs.
-- A parts checklist for each build, with a link to where each price came from.
-- Which AI models fit on each build.
-- Ten videos to watch, in order.
-- How to train your own model, and what the big AI companies' terms allow.
+The course links to a [PC guide](https://arjunkai.github.io/local-ai-pc-guide/pc-guide.html), which compares three builds from about $5,900 to about $42,500 and lists every part.
 
 ## Prices
 
-Prices are US figures gathered on December 22, 2026. They change weekly, and a few are estimates, marked as such. Check a live listing before you buy.
+US prices, collected on December 22, 2026. They change weekly, and a few are estimates, marked as such. Check a live listing before you buy.
 
 ## How it was made
 
-Researched and written with Claude, an AI assistant. The site is one file, `index.html`, with no build step. The record of its design and wording checks is in [docs/passes.md](docs/passes.md).
+Researched and written with Claude, an AI assistant. The videos were chosen from their descriptions, not from watching them in full. There is no build step: the course is `index.html` and the guide is `pc-guide.html`. The record of the guide's design checks is in [docs/passes.md](docs/passes.md).

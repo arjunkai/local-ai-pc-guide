@@ -9,6 +9,7 @@ Scores are Look, Words, Placement, Interaction, Access, States, Figures, each 0 
 | Surface | Last look | Last wording | Last interaction test | Score (L W P I A S F) | Open | State |
 |---|---|---|---|---|---|---|
 | Guide page | 2026-12-22, light and dark, 1366x700, 390x844, 320x700 | 2026-12-22 | 2026-12-22, pointer and keyboard | 3 3 3 3 3 3 3 | see "Left" | in progress |
+| Course page | 2026-12-22, light 1366x700 and dark 390x844, lessons 1, 2 and 4 | 2026-12-22 | 2026-12-22, by script and pointer | not scored | full pass not run | in progress |
 | README on GitHub | none | 2026-12-22 | none | not scored | not viewed in both GitHub themes | in progress |
 
 A second reading by a fresh AI agent, from captures taken before its findings were fixed, scored Look 3, Words 2, Placement 2, Figures 2, and left the rest unscored. The page has not been scored by a second reader since.
