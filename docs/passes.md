@@ -93,12 +93,12 @@ From the owner's notes and a full pass with production-pass 1.6.0 (16 findings) 
 
 - **Lessons:** 95 claims were checked against sources; 17 were reworded and 6 corrected. Each lesson now lists its sources.
 - **Videos:** six main videos were replaced after comparing views, likes and makers and reading full transcripts. Lesson 2 plays 18 minutes of a longer talk. Sponsors are named.
-- **Guide:** the middle build was called "Best for most", though the page's own source recommends a cheaper Mac to people who only chat. It is now "Best for training", with the Mac named beside the choices. One newer model was added, and one price updated.
+- **Guide:** the middle build was called "Best for most", though the page's own source recommends a cheaper Mac to people who only chat. It is now "For training", with the Mac named beside the choices. One newer model was added, and one price updated.
 - **PC drawing:** every part that can be pressed has the same outline, decoration is dimmed, and outlines are no longer cut off.
 - **Removed:** the "Start at" row, the Claude credits block and the guide's repeated video list.
 - **Behaviour:** links to other sites open in a new tab and say so; text no longer jumps when the font loads (0.26 to 0.01 on a phone); a video error clears once the video plays.
-- **Checked:** 50 behaviour, accessibility and contrast checks; every outside link; phone, laptop and 2560 px; a measured comparison with the previous version.
-- **Scores by that reader, before its findings were fixed (0 to 4):** course: look 3, words 2, placement 3, figures 3. Guide: look 3, words 1, placement 2, figures 2. Not scored again since.
+- **Checked:** 51 behaviour, accessibility and contrast checks; every outside link; phone, laptop and 2560 px; a measured comparison with the previous version.
+- **Scores (0 to 4), before and after the fixes, by two different readers:** course: look 3 and 3, words 2 and 3, placement 3 and 3, figures 3 and 3. Guide: look 3 and 3, words 1 and 2, placement 2 and 3, figures 2 and 3. Both readers were AI. The second one's 15 faults were then fixed where they held up; one was four source links that this round had pointed at the wrong model.
 - **Left as they are:** lesson text and boxes end at different widths; with JavaScript off the parts and models lists are hidden.
 - **Not checked:** a real phone, a screen reader, and every video watched from start to end.
 
