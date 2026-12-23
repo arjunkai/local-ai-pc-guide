@@ -63,3 +63,42 @@ Before is the first published version, which already had an earlier, partial pas
 - Six video titles are 23 px tall, one under the 24 px target, with space around them.
 - Not tested: a real screen reader, Windows contrast themes, JavaScript turned off, real phones, or any real reader.
 - Repository: no license, topics or website link yet.
+
+## Changes of 2026-12-22, second round: both pages
+
+From a full pass on both pages (39 findings) and the owner's own notes. Not yet scored by a separate reader.
+
+- **Prices:** the total now shows its range, dates, estimates and a link to sources. Corrected the Radeon R9700, Arc B70 and used RTX 3090 prices.
+- **Model sizes** now come from the files on Hugging Face. Several were too low, and one model shown as fitting the Budget build does not.
+- **Guide:** opens on the recommended build, "Before you buy" comes before the parts list, the training blocks that looked like data are gone, and the fans stop after four seconds.
+- **Course:** two new Beginner lessons, the PC guide linked at the top, "Mark as done" separate from "Next lesson" and undoable, and a memory calculator that no longer contradicts itself.
+- **Checked:** axe and the contrast scan on five lessons and the guide, light and dark at 1366x700 and light at 390x844, with no text failures. Also forced colors and JavaScript off on the guide.
+- **Left for the owner:** the Claude credits block, the guide's repeated video list, and the build names. (Settled in the fourth round.)
+
+## Changes of 2026-12-22, third round: the look of both pages
+
+From the owner's notes, a full pass on both pages (38 findings) and a look at every section (17 findings).
+
+- **One menu bar** at the top of both pages. The guide's sections moved to a list at the side, as on the course.
+- **The computer was redrawn** and its floating labels, lines and details box became one list beside it. Pointing at a part or its row marks both. Nothing flashes or jumps.
+- **Both pages share** a background, a bar, margins and link style. The accent marks only what is chosen and what fits.
+- **Course:** progress sits above the lesson list, videos are smaller, answers show a tick or a cross, and the list no longer moves when a lesson is chosen or done.
+- **Guide:** the price is said once, with its range. The model chart shows the chosen build's limit. The Ultimate motherboard's price is marked as its launch price, because no current one was found.
+- **Checked:** 43 behaviour, accessibility and contrast checks on five lessons and the guide; layout scan at 2560, 1366 and 390 px.
+- **Not checked:** a real phone, a screen reader, video playback on the live site, and a score from a separate reader since these changes.
+
+## Changes of 2026-12-22, fourth round: facts, choices and finish
+
+From the owner's notes and a full pass with production-pass 1.6.0 (16 findings) by a reader who had not been told what had changed.
+
+- **Lessons:** 95 claims were checked against sources; 17 were reworded and 6 corrected. Each lesson now lists its sources.
+- **Videos:** six main videos were replaced after comparing views, likes and makers and reading full transcripts. Lesson 2 plays 18 minutes of a longer talk. Sponsors are named.
+- **Guide:** the middle build was called "Best for most", though the page's own source recommends a cheaper Mac to people who only chat. It is now "Best for training", with the Mac named beside the choices. One newer model was added, and one price updated.
+- **PC drawing:** every part that can be pressed has the same outline, decoration is dimmed, and outlines are no longer cut off.
+- **Removed:** the "Start at" row, the Claude credits block and the guide's repeated video list.
+- **Behaviour:** links to other sites open in a new tab and say so; text no longer jumps when the font loads (0.26 to 0.01 on a phone); a video error clears once the video plays.
+- **Checked:** 50 behaviour, accessibility and contrast checks; every outside link; phone, laptop and 2560 px; a measured comparison with the previous version.
+- **Scores by that reader, before its findings were fixed (0 to 4):** course: look 3, words 2, placement 3, figures 3. Guide: look 3, words 1, placement 2, figures 2. Not scored again since.
+- **Left as they are:** lesson text and boxes end at different widths; with JavaScript off the parts and models lists are hidden.
+- **Not checked:** a real phone, a screen reader, and every video watched from start to end.
+
