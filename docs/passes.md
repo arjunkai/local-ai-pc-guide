@@ -102,3 +102,10 @@ From the owner's notes and a full pass with production-pass 1.6.0 (16 findings) 
 - **Left as they are:** lesson text and boxes end at different widths; with JavaScript off the parts and models lists are hidden.
 - **Not checked:** a real phone, a screen reader, and every video watched from start to end.
 
+## Changes of 2026-12-22, fifth round: choosing a part
+
+The owner found it hard to tell which part of the PC was selected. Pointing at a part and choosing it had looked the same.
+
+- Pointing at a part brightens its outline. Choosing it draws an orange outline round it, tints it (the case gets the outline only), and lights its row in the list once. The choice stays marked while the pointer is elsewhere.
+- The movement takes about half a second, does not repeat, and is off for people who ask for reduced motion.
+- **Checked:** 53 checks; the animation frame by frame; no dropped frames on one desktop computer. Not checked on a real phone.
